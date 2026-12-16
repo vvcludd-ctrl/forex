@@ -1,0 +1,31 @@
+{
+  "bot_token": "PASTE_BOT_TOKEN_FROM_BOTFATHER",
+  "admin_ids": [],
+
+  "deepseek": {
+    "api_keys": [],
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-chat"
+  },
+
+  "twelvedata": {
+    "api_keys": [],
+    "rpm_per_key": 8
+  },
+
+  "optional_keys": {
+    "cryptopanic": "",
+    "finnhub": "",
+    "gnews": "",
+    "newsapi": ""
+  },
+
+  "behavior": {
+    "default_lang": "id",
+    "alert_interval": 60,
+    "scan_cache_ttl": 300,
+    "news_cache_ttl": 600
+  },
+
+  "http_proxy": ""
+}

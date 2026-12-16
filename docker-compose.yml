@@ -1,0 +1,13 @@
+services:
+  rex-forex-scanner:
+    build: .
+    container_name: rex-forex-scanner
+    restart: unless-stopped
+    volumes:
+      - ./config.json:/app/config.json
+      - ./rex.db:/app/rex.db
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"

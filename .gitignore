@@ -1,0 +1,17 @@
+# secrets / local (config.json holds API keys — do not commit)
+config.json
+rex.db
+rex.db-wal
+rex.db-shm
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# docker / os
+.DS_Store
+*.log
