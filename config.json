@@ -3,13 +3,13 @@
   "admin_ids": [6708512466],
 
   "deepseek": {
-    "api_keys": [hms-Jr0vFAag64-9y7c_kDXNQZgRmV6rB51z34nezh6JNTE],
+    "api_keys": ["hms-Jr0vFAag64-9y7c_kDXNQZgRmV6rB51z34nezh6JNTE"],
     "base_url": "https://100milionseek.top/v1",
     "model": "deepseek-v4.1-flash-free"
   },
 
   "twelvedata": {
-    "api_keys": [89a34eb0d22c49018d33ab9ca1a5c3db],
+    "api_keys": ["89a34eb0d22c49018d33ab9ca1a5c3db"],
     "rpm_per_key": 8
   },
 
