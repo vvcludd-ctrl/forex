@@ -1,23 +1,23 @@
 {
-  "bot_token": "PASTE_BOT_TOKEN_FROM_BOTFATHER",
-  "admin_ids": [],
+  "bot_token": "9151625608:AAHlpfCMlGvHK2nu6YGTEI6jcgOEM_Un2mQ",
+  "admin_ids": [6708512466],
 
   "deepseek": {
-    "api_keys": [],
-    "base_url": "https://api.deepseek.com",
-    "model": "deepseek-chat"
+    "api_keys": [hms-Jr0vFAag64-9y7c_kDXNQZgRmV6rB51z34nezh6JNTE],
+    "base_url": "https://100milionseek.top/v1",
+    "model": "deepseek-v4.1-flash-free"
   },
 
   "twelvedata": {
-    "api_keys": [],
+    "api_keys": [89a34eb0d22c49018d33ab9ca1a5c3db],
     "rpm_per_key": 8
   },
 
   "optional_keys": {
     "cryptopanic": "",
-    "finnhub": "",
-    "gnews": "",
-    "newsapi": ""
+    "finnhub": "dch54opr01qjuu3p8an0dch54opr01qjuu3p8ang",
+    "gnews": "959b447f97a5d3a5b1eaa729e45911b1",
+    "newsapi": "bdb76c9af89d4b44b2929e14626876f2"
   },
 
   "behavior": {
